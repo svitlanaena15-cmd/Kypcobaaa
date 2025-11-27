@@ -1,0 +1,13 @@
+C:\Kypcoba\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\bin\Debug\net8.0\LibraryLogic (BLL).deps.json
+C:\Kypcoba\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\bin\Debug\net8.0\LibraryLogic (BLL).dll
+C:\Kypcoba\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\bin\Debug\net8.0\LibraryLogic (BLL).pdb
+C:\Kypcoba\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\bin\Debug\net8.0\DataAccess (DAL).dll
+C:\Kypcoba\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\bin\Debug\net8.0\DataAccess (DAL).pdb
+C:\Kypcoba\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\obj\Debug\net8.0\LibraryLogic (BLL).csproj.AssemblyReference.cache
+C:\Kypcoba\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\obj\Debug\net8.0\LibraryLogic (BLL).GeneratedMSBuildEditorConfig.editorconfig
+C:\Kypcoba\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\obj\Debug\net8.0\LibraryLogic (BLL).csproj.CoreCompileInputs.cache
+C:\Kypcoba\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\obj\Debug\net8.0\LibraryL.FCAC06EC.Up2Date
+C:\Kypcoba\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\obj\Debug\net8.0\LibraryLogic (BLL).dll
+C:\Kypcoba\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\obj\Debug\net8.0\refint\LibraryLogic (BLL).dll
+C:\Kypcoba\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\obj\Debug\net8.0\LibraryLogic (BLL).pdb
+C:\Kypcoba\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\obj\Debug\net8.0\ref\LibraryLogic (BLL).dll

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibraryLogic (BLL)", "LibraryLogic (BLL)\LibraryLogic (BLL).csproj", "{FFFF3C60-E603-4475-A2FA-617B32491E46}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FFFF3C60-E603-4475-A2FA-617B32491E46}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FFFF3C60-E603-4475-A2FA-617B32491E46}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FFFF3C60-E603-4475-A2FA-617B32491E46}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FFFF3C60-E603-4475-A2FA-617B32491E46}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A38BB8D4-2405-48B5-B20D-497ED6A3E5D4}
+	EndGlobalSection
+EndGlobal

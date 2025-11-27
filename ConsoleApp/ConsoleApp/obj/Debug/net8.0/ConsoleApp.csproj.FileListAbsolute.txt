@@ -1,0 +1,19 @@
+C:\Kypcoba\ConsoleProgram\ConsoleApp\ConsoleApp\obj\Debug\net8.0\ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Kypcoba\ConsoleProgram\ConsoleApp\ConsoleApp\obj\Debug\net8.0\ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Kypcoba\ConsoleProgram\ConsoleApp\ConsoleApp\bin\Debug\net8.0\ConsoleApp.exe
+C:\Kypcoba\ConsoleProgram\ConsoleApp\ConsoleApp\bin\Debug\net8.0\ConsoleApp.dll.config
+C:\Kypcoba\ConsoleProgram\ConsoleApp\ConsoleApp\bin\Debug\net8.0\ConsoleApp.deps.json
+C:\Kypcoba\ConsoleProgram\ConsoleApp\ConsoleApp\bin\Debug\net8.0\ConsoleApp.runtimeconfig.json
+C:\Kypcoba\ConsoleProgram\ConsoleApp\ConsoleApp\bin\Debug\net8.0\ConsoleApp.dll
+C:\Kypcoba\ConsoleProgram\ConsoleApp\ConsoleApp\bin\Debug\net8.0\ConsoleApp.pdb
+C:\Kypcoba\ConsoleProgram\ConsoleApp\ConsoleApp\bin\Debug\net8.0\DataAccess (DAL).dll
+C:\Kypcoba\ConsoleProgram\ConsoleApp\ConsoleApp\bin\Debug\net8.0\LibraryLogic (BLL).dll
+C:\Kypcoba\ConsoleProgram\ConsoleApp\ConsoleApp\bin\Debug\net8.0\DataAccess (DAL).pdb
+C:\Kypcoba\ConsoleProgram\ConsoleApp\ConsoleApp\bin\Debug\net8.0\LibraryLogic (BLL).pdb
+C:\Kypcoba\ConsoleProgram\ConsoleApp\ConsoleApp\obj\Debug\net8.0\ConsoleApp.csproj.AssemblyReference.cache
+C:\Kypcoba\ConsoleProgram\ConsoleApp\ConsoleApp\obj\Debug\net8.0\ConsoleApp.csproj.Up2Date
+C:\Kypcoba\ConsoleProgram\ConsoleApp\ConsoleApp\obj\Debug\net8.0\ConsoleApp.dll
+C:\Kypcoba\ConsoleProgram\ConsoleApp\ConsoleApp\obj\Debug\net8.0\refint\ConsoleApp.dll
+C:\Kypcoba\ConsoleProgram\ConsoleApp\ConsoleApp\obj\Debug\net8.0\ConsoleApp.pdb
+C:\Kypcoba\ConsoleProgram\ConsoleApp\ConsoleApp\obj\Debug\net8.0\ConsoleApp.genruntimeconfig.cache
+C:\Kypcoba\ConsoleProgram\ConsoleApp\ConsoleApp\obj\Debug\net8.0\ref\ConsoleApp.dll

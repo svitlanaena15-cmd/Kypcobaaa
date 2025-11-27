@@ -1,0 +1,31 @@
+C:\Users\Дима\Desktop\Work Area\at work\Zulu\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\obj\Debug\DataAccess (DAL).csproj.AssemblyReference.cache
+C:\Users\Дима\Desktop\Work Area\at work\Zulu\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\obj\Debug\DataAccess (DAL).csproj.CoreCompileInputs.cache
+C:\Users\Дима\Desktop\Work Area\at work\Zulu\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\bin\Debug\DataAccess (DAL).dll
+C:\Users\Дима\Desktop\Work Area\at work\Zulu\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\bin\Debug\DataAccess (DAL).pdb
+C:\Users\Дима\Desktop\Work Area\at work\Zulu\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\obj\Debug\DataAccess (DAL).dll
+C:\Users\Дима\Desktop\Work Area\at work\Zulu\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\obj\Debug\DataAccess (DAL).pdb
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\obj\Debug\DataAccess (DAL).csproj.AssemblyReference.cache
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\obj\Debug\DataAccess (DAL).csproj.CoreCompileInputs.cache
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\obj\Debug\DataAccess (DAL).dll
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\obj\Debug\DataAccess (DAL).pdb
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\bin\Debug\DataAccess (DAL).dll
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\bin\Debug\DataAccess (DAL).pdb
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\bin\Debug\System.Buffers.dll
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\bin\Debug\System.Memory.dll
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\bin\Debug\System.Text.Json.dll
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\bin\Debug\System.Buffers.xml
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\bin\Debug\System.Memory.xml
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\bin\Debug\System.Text.Json.xml
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\DataAccess (DAL)\DataAccess (DAL)\obj\Debug\DataAcce.93541D37.Up2Date

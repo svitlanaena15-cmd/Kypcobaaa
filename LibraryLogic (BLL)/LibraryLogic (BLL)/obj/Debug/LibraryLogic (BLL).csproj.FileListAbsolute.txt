@@ -1,0 +1,18 @@
+C:\Users\Дима\Desktop\Work Area\at work\Zulu\#4-12573\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\obj\Debug\LibraryLogic (BLL).csproj.AssemblyReference.cache
+C:\Users\Дима\Desktop\Work Area\at work\Zulu\#4-12573\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\obj\Debug\LibraryLogic (BLL).csproj.CoreCompileInputs.cache
+C:\Users\Дима\Desktop\Work Area\at work\Zulu\#4-12573\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\bin\Debug\LibraryLogic (BLL).dll
+C:\Users\Дима\Desktop\Work Area\at work\Zulu\#4-12573\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\bin\Debug\LibraryLogic (BLL).pdb
+C:\Users\Дима\Desktop\Work Area\at work\Zulu\#4-12573\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\bin\Debug\DataAccess (DAL).dll
+C:\Users\Дима\Desktop\Work Area\at work\Zulu\#4-12573\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\bin\Debug\DataAccess (DAL).pdb
+C:\Users\Дима\Desktop\Work Area\at work\Zulu\#4-12573\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\obj\Debug\LibraryL.FCAC06EC.Up2Date
+C:\Users\Дима\Desktop\Work Area\at work\Zulu\#4-12573\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\obj\Debug\LibraryLogic (BLL).dll
+C:\Users\Дима\Desktop\Work Area\at work\Zulu\#4-12573\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\obj\Debug\LibraryLogic (BLL).pdb
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\obj\Debug\LibraryLogic (BLL).csproj.AssemblyReference.cache
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\obj\Debug\LibraryLogic (BLL).csproj.CoreCompileInputs.cache
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\obj\Debug\LibraryLogic (BLL).dll
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\obj\Debug\LibraryLogic (BLL).pdb
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\bin\Debug\LibraryLogic (BLL).dll
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\bin\Debug\LibraryLogic (BLL).pdb
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\bin\Debug\DataAccess (DAL).dll
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\bin\Debug\DataAccess (DAL).pdb
+C:\Users\Дима\Desktop\Work Area\Complated orders\ZULU\#4-12573\ConsoleProgram\LibraryLogic (BLL)\LibraryLogic (BLL)\obj\Debug\LibraryL.FCAC06EC.Up2Date
